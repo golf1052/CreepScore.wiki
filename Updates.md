@@ -29,6 +29,6 @@ This returns a Summoner with all its fields loaded. This includes rune and maste
 
 There are also more documentation notes in the code so read through things to see what else I've noted.
 
-12/16/13
+12/17/13
 ------------
 Fixed a bug where joinDateLong would be null because if the player has not joined the team yet their joinDate will not exist.
