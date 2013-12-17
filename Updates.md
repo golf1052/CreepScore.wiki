@@ -22,8 +22,7 @@ This returns a List<RunePage> for the summoner golf1052 that we loaded above. Sa
 
 If you want to fully load a summoners data all at once you would call:  
 <code>
-Summoner golf1052 = await creepScore.RetrieveCompleteSummoner  
-(CreepScore.Region.NA, CreepScore.Season.Season3, "golf1052", false);  
+Summoner golf1052 = await creepScore.RetrieveCompleteSummoner(CreepScore.Region.NA, CreepScore.Season.Season3, "golf1052", false);  
 </code>
 This returns a Summoner with all its fields loaded. This includes rune and mastery pages, recent games, league data, stats for normals and ranked, and team data. If the summoner is not level 30 then league data, ranked data, and team data will not be loaded. The Season argument tells the library which season to load the data from for normal and ranked stats. Season 4 hasn't started yet so only use Season 3 for now.
 
