@@ -33,3 +33,7 @@ There are also more documentation notes in the code so read through things to se
 Fixed a bug where joinDateLong would be null because if the player has not joined the team yet their joinDate will not exist.
 
 Added summoner spell enum. Now converts spellId int's to what they are actually called. Also added tons of stuff in GameConstants. Those things aren't fully laid out yet except for masteries. Will add function for masteries probably tomorrow.
+
+12/18/13
+-----------
+Fixed a bug where secondLastJoinDateLong and thirdLastJoinDate long could be null and cause a null reference exception. Now both are nullable. Also added function for masteries in GameConstants.
