@@ -37,3 +37,7 @@ Added summoner spell enum. Now converts spellId int's to what they are actually 
 12/18/13
 -----------
 Fixed a bug where secondLastJoinDateLong and thirdLastJoinDate long could be null and cause a null reference exception. Now both are nullable. Also added function for masteries in GameConstants.
+
+12/20/13
+-----------
+Updated the library to the new API version.
