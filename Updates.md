@@ -41,3 +41,7 @@ Fixed a bug where secondLastJoinDateLong and thirdLastJoinDate long could be nul
 12/20/13
 -----------
 Updated the library to the new API version.
+
+4/3/14
+-----------
+Started to update the library to the newest API version. It should take a couple days to get everything fully updated.
