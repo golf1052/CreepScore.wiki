@@ -1,3 +1,7 @@
+6/15/14
+-------------
+After a long period of doing nothing the API is fully updated with tests except for static data. Static data will be done soon.
+
 12/16/13
 -------------
 Added all web calls. They are all asynchronous so you can use async/await Some examples:
