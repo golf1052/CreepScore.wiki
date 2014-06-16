@@ -1,3 +1,25 @@
+6/15/14
+-------------
+After a long period of doing nothing the API is fully updated with tests except for static data. Static data will be done soon.
+
+4/3/14
+-----------
+Started to update the library to the newest API version. It should take a couple days to get everything fully updated.
+
+12/20/13
+-----------
+Updated the library to the new API version.
+
+12/18/13
+-----------
+Fixed a bug where secondLastJoinDateLong and thirdLastJoinDate long could be null and cause a null reference exception. Now both are nullable. Also added function for masteries in GameConstants.
+
+12/17/13
+------------
+Fixed a bug where joinDateLong would be null because if the player has not joined the team yet their joinDate will not exist.
+
+Added summoner spell enum. Now converts spellId int's to what they are actually called. Also added tons of stuff in GameConstants. Those things aren't fully laid out yet except for masteries. Will add function for masteries probably tomorrow.
+
 12/16/13
 -------------
 Added all web calls. They are all asynchronous so you can use async/await Some examples:
@@ -27,25 +49,3 @@ Summoner golf1052 = await creepScore.RetrieveCompleteSummoner(CreepScore.Region.
 This returns a Summoner with all its fields loaded. This includes rune and mastery pages, recent games, league data, stats for normals and ranked, and team data. If the summoner is not level 30 then league data, ranked data, and team data will not be loaded. The Season argument tells the library which season to load the data from for normal and ranked stats. Season 4 hasn't started yet so only use Season 3 for now.
 
 There are also more documentation notes in the code so read through things to see what else I've noted.
-
-12/17/13
-------------
-Fixed a bug where joinDateLong would be null because if the player has not joined the team yet their joinDate will not exist.
-
-Added summoner spell enum. Now converts spellId int's to what they are actually called. Also added tons of stuff in GameConstants. Those things aren't fully laid out yet except for masteries. Will add function for masteries probably tomorrow.
-
-12/18/13
------------
-Fixed a bug where secondLastJoinDateLong and thirdLastJoinDate long could be null and cause a null reference exception. Now both are nullable. Also added function for masteries in GameConstants.
-
-12/20/13
------------
-Updated the library to the new API version.
-
-4/3/14
------------
-Started to update the library to the newest API version. It should take a couple days to get everything fully updated.
-
-6/15/14
--------------
-After a long period of doing nothing the API is fully updated with tests except for static data. Static data will be done soon.
