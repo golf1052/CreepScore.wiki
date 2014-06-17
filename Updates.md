@@ -1,3 +1,7 @@
+6/17/14
+-------------
+Everything is updated with tests! The API is fully up to date! Go use it!
+
 6/15/14
 -------------
 After a long period of doing nothing the API is fully updated with tests except for static data. Static data will be done soon.
