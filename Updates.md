@@ -1,3 +1,7 @@
+8/28/14
+-------
+Updated library to include support for new advanced match history data.
+
 6/17/14
 -------------
 Everything is updated with tests! The API is fully up to date! Go use it!
